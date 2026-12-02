@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Parallelisation and scaling</title><desc>Speedup approaches the limit of 10.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Parallelisation and scaling</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="112.0" y1="393" x2="112.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="393.0" x2="820" y2="393.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="112.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">1</text>
+<text x="102" y="399.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0</text>
+<line x1="253.6" y1="393" x2="253.6" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="335.0" x2="820" y2="335.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="253.6" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">7.2</text>
+<text x="102" y="341.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">2</text>
+<line x1="395.2" y1="393" x2="395.2" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="277.0" x2="820" y2="277.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="395.2" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">13.4</text>
+<text x="102" y="283.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">4</text>
+<line x1="536.8000000000001" y1="393" x2="536.8000000000001" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="219.0" x2="820" y2="219.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="536.8000000000001" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">19.6</text>
+<text x="102" y="225.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">6</text>
+<line x1="678.4" y1="393" x2="678.4" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="161.0" x2="820" y2="161.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="678.4" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">25.8</text>
+<text x="102" y="167.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">8</text>
+<line x1="820.0" y1="393" x2="820.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="103.0" x2="820" y2="103.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="820.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">32</text>
+<text x="102" y="109.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">10</text>
+<line x1="112" y1="393" x2="820" y2="393" stroke="#243044" stroke-width="2"/>
+<line x1="112" y1="393" x2="112" y2="103" stroke="#243044" stroke-width="2"/>
+<text x="466" y="456" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">p</text>
+<g transform="translate(34 248) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">S(p)</text></g>
+<polyline points="112.00,364.00 134.84,340.27 157.68,320.50 180.52,303.77 203.35,289.43 226.19,277.00 249.03,266.12 271.87,256.53 294.71,248.00 317.55,240.37 340.39,233.50 363.23,227.29 386.06,221.64 408.90,216.48 431.74,211.75 454.58,207.40 477.42,203.38 500.26,199.67 523.10,196.21 545.94,193.00 568.77,190.00 591.61,187.19 614.45,184.56 637.29,182.09 660.13,179.76 682.97,177.57 705.81,175.50 728.65,173.54 751.48,171.68 774.32,169.92 797.16,168.25 820.00,166.66" fill="none" stroke="#155b92" stroke-width="3"/>
+<line x1="145" y1="87" x2="171" y2="87" stroke="#155b92" stroke-width="4"/>
+<text x="179" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">s = 0.1</text>
+<polyline points="112.00,103.00 820.00,103.00" fill="none" stroke="#b14a27" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="380" y1="87" x2="406" y2="87" stroke="#b14a27" stroke-width="4"/>
+<text x="414" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">Limit</text>
+</svg>

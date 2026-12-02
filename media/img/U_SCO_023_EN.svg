@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Finite elements and weak form</title><desc>Hat function of the only interior node.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Finite elements and weak form</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="112.0" y1="393" x2="112.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="393.0" x2="820" y2="393.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="112.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0</text>
+<text x="102" y="399.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0</text>
+<line x1="253.6" y1="393" x2="253.6" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="335.0" x2="820" y2="335.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="253.6" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.2</text>
+<text x="102" y="341.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.2</text>
+<line x1="395.2" y1="393" x2="395.2" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="277.0" x2="820" y2="277.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="395.2" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.4</text>
+<text x="102" y="283.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.4</text>
+<line x1="536.8" y1="393" x2="536.8" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="219.0" x2="820" y2="219.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="536.8" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.6</text>
+<text x="102" y="225.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.6</text>
+<line x1="678.4" y1="393" x2="678.4" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="161.0" x2="820" y2="161.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="678.4" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.8</text>
+<text x="102" y="167.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.8</text>
+<line x1="820.0" y1="393" x2="820.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="103.0" x2="820" y2="103.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="820.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">1</text>
+<text x="102" y="109.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">1</text>
+<line x1="112" y1="393" x2="820" y2="393" stroke="#243044" stroke-width="2"/>
+<line x1="112" y1="393" x2="112" y2="103" stroke="#243044" stroke-width="2"/>
+<text x="466" y="456" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">x</text>
+<g transform="translate(34 248) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">φ(x)</text></g>
+<polyline points="112.00,393.00 466.00,103.00 820.00,393.00" fill="none" stroke="#155b92" stroke-width="3"/>
+<circle cx="112.0" cy="393.0" r="5" fill="#155b92"/>
+<circle cx="466.0" cy="103.0" r="5" fill="#155b92"/>
+<circle cx="820.0" cy="393.0" r="5" fill="#155b92"/>
+<line x1="145" y1="87" x2="171" y2="87" stroke="#155b92" stroke-width="4"/>
+<text x="179" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">Hat function</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Modelling and scaling</title><desc>Dimensionless temperature decreases exponentially.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Modelling and scaling</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="112.0" y1="393" x2="112.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="393.0" x2="820" y2="393.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="112.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0</text>
+<text x="102" y="399.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0</text>
+<line x1="253.6" y1="393" x2="253.6" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="335.0" x2="820" y2="335.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="253.6" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">1</text>
+<text x="102" y="341.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.2</text>
+<line x1="395.2" y1="393" x2="395.2" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="277.0" x2="820" y2="277.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="395.2" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">2</text>
+<text x="102" y="283.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.4</text>
+<line x1="536.8" y1="393" x2="536.8" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="219.0" x2="820" y2="219.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="536.8" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">3</text>
+<text x="102" y="225.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.6</text>
+<line x1="678.4" y1="393" x2="678.4" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="161.0" x2="820" y2="161.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="678.4" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">4</text>
+<text x="102" y="167.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.8</text>
+<line x1="820.0" y1="393" x2="820.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="103.0" x2="820" y2="103.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="820.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">5</text>
+<text x="102" y="109.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">1</text>
+<line x1="112" y1="393" x2="820" y2="393" stroke="#243044" stroke-width="2"/>
+<line x1="112" y1="393" x2="112" y2="103" stroke="#243044" stroke-width="2"/>
+<text x="466" y="456" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">τ = kt</text>
+<g transform="translate(34 248) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">θ</text></g>
+<polyline points="112.00,103.00 119.08,117.14 126.16,130.60 133.24,143.39 140.32,155.57 147.40,167.15 154.48,178.16 161.56,188.64 168.64,198.61 175.72,208.09 182.80,217.11 189.88,225.68 196.96,233.84 204.04,241.61 211.12,248.99 218.20,256.01 225.28,262.69 232.36,269.05 239.44,275.09 246.52,280.85 253.60,286.31 260.68,291.52 267.76,296.47 274.84,301.18 281.92,305.65 289.00,309.91 296.08,313.97 303.16,317.82 310.24,321.49 317.32,324.97 324.40,328.29 331.48,331.45 338.56,334.45 345.64,337.31 352.72,340.02 359.80,342.61 366.88,345.06 373.96,347.40 381.04,349.63 388.12,351.74 395.20,353.75 402.28,355.67 409.36,357.49 416.44,359.22 423.52,360.87 430.60,362.43 437.68,363.92 444.76,365.34 451.84,366.69 458.92,367.97 466.00,369.20 473.08,370.36 480.16,371.46 487.24,372.51 494.32,373.51 501.40,374.46 508.48,375.37 515.56,376.23 522.64,377.04 529.72,377.82 536.80,378.56 543.88,379.27 550.96,379.94 558.04,380.57 565.12,381.18 572.20,381.76 579.28,382.30 586.36,382.83 593.44,383.32 600.52,383.79 607.60,384.24 614.68,384.67 621.76,385.08 628.84,385.46 635.92,385.83 643.00,386.18 650.08,386.51 657.16,386.83 664.24,387.13 671.32,387.42 678.40,387.69 685.48,387.95 692.56,388.19 699.64,388.43 706.72,388.65 713.80,388.86 720.88,389.07 727.96,389.26 735.04,389.44 742.12,389.61 749.20,389.78 756.28,389.94 763.36,390.08 770.44,390.23 777.52,390.36 784.60,390.49 791.68,390.61 798.76,390.73 805.84,390.84 812.92,390.95 820.00,391.05" fill="none" stroke="#155b92" stroke-width="3"/>
+<line x1="145" y1="87" x2="171" y2="87" stroke="#155b92" stroke-width="4"/>
+<text x="179" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">exp(−τ)</text>
+</svg>

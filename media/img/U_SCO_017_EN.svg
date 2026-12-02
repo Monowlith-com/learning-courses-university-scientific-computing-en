@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Gradients and constrained optimisation</title><desc>The constrained minimum is at boundary x=2.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Gradients and constrained optimisation</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="112.0" y1="393" x2="112.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="393.0" x2="820" y2="393.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="112.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0</text>
+<text x="102" y="399.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0</text>
+<line x1="253.6" y1="393" x2="253.6" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="335.0" x2="820" y2="335.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="253.6" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.8</text>
+<text x="102" y="341.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">1.8</text>
+<line x1="395.2" y1="393" x2="395.2" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="277.0" x2="820" y2="277.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="395.2" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">1.6</text>
+<text x="102" y="283.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">3.6</text>
+<line x1="536.8" y1="393" x2="536.8" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="218.99999999999997" x2="820" y2="218.99999999999997" stroke="#e1e6eb" stroke-width="1"/>
+<text x="536.8" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">2.4</text>
+<text x="102" y="224.99999999999997" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">5.4</text>
+<line x1="678.4" y1="393" x2="678.4" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="161.0" x2="820" y2="161.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="678.4" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">3.2</text>
+<text x="102" y="167.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">7.2</text>
+<line x1="820.0" y1="393" x2="820.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="103.0" x2="820" y2="103.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="820.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">4</text>
+<text x="102" y="109.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">9</text>
+<line x1="112" y1="393" x2="820" y2="393" stroke="#243044" stroke-width="2"/>
+<line x1="112" y1="393" x2="112" y2="103" stroke="#243044" stroke-width="2"/>
+<text x="466" y="456" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">x</text>
+<g transform="translate(34 248) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">J(x)</text></g>
+<polyline points="112.00,103.00 120.85,112.59 129.70,122.01 138.55,131.27 147.40,140.38 156.25,149.32 165.10,158.10 173.95,166.72 182.80,175.18 191.65,183.48 200.50,191.61 209.35,199.59 218.20,207.40 227.05,215.05 235.90,222.54 244.75,229.88 253.60,237.04 262.45,244.05 271.30,250.90 280.15,257.59 289.00,264.11 297.85,270.48 306.70,276.68 315.55,282.72 324.40,288.60 333.25,294.32 342.10,299.88 350.95,305.27 359.80,310.51 368.65,315.59 377.50,320.50 386.35,325.25 395.20,329.84 404.05,334.27 412.90,338.54 421.75,342.65 430.60,346.60 439.45,350.39 448.30,354.01 457.15,357.48 466.00,360.78" fill="none" stroke="#155b92" stroke-width="3"/>
+<line x1="145" y1="87" x2="171" y2="87" stroke="#155b92" stroke-width="4"/>
+<text x="179" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">Feasible</text>
+<polyline points="466.00,360.78 474.85,363.92 483.70,366.90 492.55,369.72 501.40,372.38 510.25,374.88 519.10,377.21 527.95,379.39 536.80,381.40 545.65,383.25 554.50,384.94 563.35,386.48 572.20,387.84 581.05,389.05 589.90,390.10 598.75,390.99 607.60,391.71 616.45,392.27 625.30,392.68 634.15,392.92 643.00,393.00 651.85,392.92 660.70,392.68 669.55,392.27 678.40,391.71 687.25,390.99 696.10,390.10 704.95,389.05 713.80,387.84 722.65,386.48 731.50,384.94 740.35,383.25 749.20,381.40 758.05,379.39 766.90,377.21 775.75,374.88 784.60,372.38 793.45,369.72 802.30,366.90 811.15,363.92 820.00,360.78" fill="none" stroke="#b14a27" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="380" y1="87" x2="406" y2="87" stroke="#b14a27" stroke-width="4"/>
+<text x="414" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">Unconstrained</text>
+</svg>

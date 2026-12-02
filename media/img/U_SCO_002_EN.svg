@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Floating point and rounding</title><desc>Direct evaluation loses a small difference; the quotient form preserves it.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Floating point and rounding</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<rect x="50.5" y="158" width="245" height="155" rx="10" fill="#fff" stroke="#78879a" stroke-width="2"/>
+<text x="173.0" y="232.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#243044">x = 10⁻¹⁶</text>
+<line x1="298.5" y1="235" x2="323.5" y2="235" stroke="#155b92" stroke-width="3"/>
+<path d="M 315.5 228 L 324.5 235 L 315.5 242" fill="none" stroke="#155b92" stroke-width="3"/>
+<rect x="327.5" y="158" width="245" height="155" rx="10" fill="#fff" stroke="#78879a" stroke-width="2"/>
+<text x="450.0" y="232.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#243044">1 + x → 1</text>
+<line x1="575.5" y1="235" x2="600.5" y2="235" stroke="#155b92" stroke-width="3"/>
+<path d="M 592.5 228 L 601.5 235 L 592.5 242" fill="none" stroke="#155b92" stroke-width="3"/>
+<rect x="604.5" y="158" width="245" height="155" rx="10" fill="#fff" stroke="#78879a" stroke-width="2"/>
+<text x="727.0" y="232.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#243044">√1 − 1 = 0</text>
+<text x="450" y="385" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">Stable alternative: x / (√(1+x)+1) ≈ 5·10⁻¹⁷</text>
+</svg>

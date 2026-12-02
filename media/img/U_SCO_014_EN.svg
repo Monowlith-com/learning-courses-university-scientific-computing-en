@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Numerical differentiation</title><desc>Nodes of the central difference.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Numerical differentiation</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="120.0" y1="250" x2="780.0" y2="250" stroke="#657385" stroke-width="3"/>
+<circle cx="120.0" cy="250" r="10" fill="#b14a27"/>
+<text x="120.0" y="212" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">x−h</text>
+<line x1="128.0" y1="302" x2="442.0" y2="302" stroke="#78879a" stroke-width="1"/>
+<text x="285.0" y="334" font-size="20" font-weight="normal" text-anchor="middle" fill="#243044">h</text>
+<circle cx="450.0" cy="250" r="10" fill="#155b92"/>
+<text x="450.0" y="212" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">x</text>
+<line x1="458.0" y1="302" x2="772.0" y2="302" stroke="#78879a" stroke-width="1"/>
+<text x="615.0" y="334" font-size="20" font-weight="normal" text-anchor="middle" fill="#243044">h</text>
+<circle cx="780.0" cy="250" r="10" fill="#b14a27"/>
+<text x="780.0" y="212" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">x+h</text>
+<text x="450" y="417" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">Central: difference of outer values / (2h)</text>
+</svg>

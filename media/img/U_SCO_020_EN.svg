@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Adaptive time steps and events</title><desc>Event when the solution falls through 0.5.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Adaptive time steps and events</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="112.0" y1="393" x2="112.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="393.0" x2="820" y2="393.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="112.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0</text>
+<text x="102" y="399.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0</text>
+<line x1="253.6" y1="393" x2="253.6" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="335.0" x2="820" y2="335.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="253.6" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.2</text>
+<text x="102" y="341.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.2</text>
+<line x1="395.2" y1="393" x2="395.2" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="277.0" x2="820" y2="277.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="395.2" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.4</text>
+<text x="102" y="283.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.4</text>
+<line x1="536.8" y1="393" x2="536.8" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="219.0" x2="820" y2="219.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="536.8" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.6</text>
+<text x="102" y="225.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.6</text>
+<line x1="678.4" y1="393" x2="678.4" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="161.0" x2="820" y2="161.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="678.4" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.8</text>
+<text x="102" y="167.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0.8</text>
+<line x1="820.0" y1="393" x2="820.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="103.0" x2="820" y2="103.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="820.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">1</text>
+<text x="102" y="109.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">1</text>
+<line x1="112" y1="393" x2="820" y2="393" stroke="#243044" stroke-width="2"/>
+<line x1="112" y1="393" x2="112" y2="103" stroke="#243044" stroke-width="2"/>
+<text x="466" y="456" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">t</text>
+<g transform="translate(34 248) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">y</text></g>
+<polyline points="112.00,103.00 119.08,105.89 126.16,108.74 133.24,111.57 140.32,114.37 147.40,117.14 154.48,119.89 161.56,122.61 168.64,125.30 175.72,127.96 182.80,130.60 189.88,133.21 196.96,135.79 204.04,138.35 211.12,140.89 218.20,143.39 225.28,145.88 232.36,148.34 239.44,150.77 246.52,153.18 253.60,155.57 260.68,157.93 267.76,160.27 274.84,162.59 281.92,164.88 289.00,167.15 296.08,169.40 303.16,171.62 310.24,173.82 317.32,176.00 324.40,178.16 331.48,180.30 338.56,182.42 345.64,184.51 352.72,186.59 359.80,188.64 366.88,190.67 373.96,192.69 381.04,194.68 388.12,196.65 395.20,198.61 402.28,200.54 409.36,202.46 416.44,204.35 423.52,206.23 430.60,208.09 437.68,209.93 444.76,211.75 451.84,213.55 458.92,215.34 466.00,217.11 473.08,218.86 480.16,220.59 487.24,222.30 494.32,224.00 501.40,225.68 508.48,227.35 515.56,229.00 522.64,230.63 529.72,232.25 536.80,233.84 543.88,235.43 550.96,237.00 558.04,238.55 565.12,240.09 572.20,241.61 579.28,243.11 586.36,244.60 593.44,246.08 600.52,247.54 607.60,248.99 614.68,250.42 621.76,251.84 628.84,253.25 635.92,254.64 643.00,256.01 650.08,257.38 657.16,258.73 664.24,260.06 671.32,261.39 678.40,262.69 685.48,263.99 692.56,265.27 699.64,266.55 706.72,267.80 713.80,269.05 720.88,270.28 727.96,271.50 735.04,272.71 742.12,273.91 749.20,275.09 756.28,276.27 763.36,277.43 770.44,278.58 777.52,279.72 784.60,280.85 791.68,281.96 798.76,283.07 805.84,284.16 812.92,285.24 820.00,286.31" fill="none" stroke="#155b92" stroke-width="3"/>
+<line x1="145" y1="87" x2="171" y2="87" stroke="#155b92" stroke-width="4"/>
+<text x="179" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">y(t)</text>
+<polyline points="112.00,248.00 820.00,248.00" fill="none" stroke="#b14a27" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="380" y1="87" x2="406" y2="87" stroke="#b14a27" stroke-width="4"/>
+<text x="414" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">Threshold</text>
+<circle cx="602.7482038364412" cy="248.0" r="5" fill="#3b8051"/>
+<line x1="615" y1="87" x2="641" y2="87" stroke="#3b8051" stroke-width="4"/>
+<text x="649" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">Event</text>
+</svg>

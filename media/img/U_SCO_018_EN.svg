@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" font-family="Arial, sans-serif">
+<title>Inverse problems and regularisation</title><desc>Regularisation filter limits amplification of small singular values.</desc>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="46" font-size="28" font-weight="bold" text-anchor="middle" fill="#243044">Inverse problems and regularisation</text>
+<line x1="44" y1="68" x2="856" y2="68" stroke="#b4bec9" stroke-width="1"/>
+<line x1="112.0" y1="393" x2="112.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="393.0" x2="820" y2="393.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="112.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0</text>
+<text x="102" y="399.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">0</text>
+<line x1="253.6" y1="393" x2="253.6" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="335.0" x2="820" y2="335.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="253.6" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.2</text>
+<text x="102" y="341.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">1</text>
+<line x1="395.2" y1="393" x2="395.2" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="277.0" x2="820" y2="277.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="395.2" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.4</text>
+<text x="102" y="283.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">2</text>
+<line x1="536.8" y1="393" x2="536.8" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="219.0" x2="820" y2="219.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="536.8" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.6</text>
+<text x="102" y="225.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">3</text>
+<line x1="678.4" y1="393" x2="678.4" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="161.0" x2="820" y2="161.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="678.4" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">0.8</text>
+<text x="102" y="167.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">4</text>
+<line x1="820.0" y1="393" x2="820.0" y2="103" stroke="#e1e6eb" stroke-width="1"/>
+<line x1="112" y1="103.0" x2="820" y2="103.0" stroke="#e1e6eb" stroke-width="1"/>
+<text x="820.0" y="421" font-size="18" font-weight="normal" text-anchor="middle" fill="#243044">1</text>
+<text x="102" y="109.0" font-size="18" font-weight="normal" text-anchor="end" fill="#243044">5</text>
+<line x1="112" y1="393" x2="820" y2="393" stroke="#243044" stroke-width="2"/>
+<line x1="112" y1="393" x2="112" y2="103" stroke="#243044" stroke-width="2"/>
+<text x="466" y="456" font-size="23" font-weight="normal" text-anchor="middle" fill="#243044">σ</text>
+<g transform="translate(34 248) rotate(-90)"><text x="0" y="0" font-size="22" font-weight="normal" text-anchor="middle" fill="#243044">Filter</text></g>
+<polyline points="112.00,393.00 119.08,335.57 126.16,281.46 133.24,233.37 140.32,193.00 147.40,161.00 154.48,137.12 161.56,120.52 168.64,110.07 175.72,104.60 182.80,103.00 189.88,104.31 196.96,107.75 204.04,112.70 211.12,118.68 218.20,125.31 225.28,132.33 232.36,139.53 239.44,146.77 246.52,153.95 253.60,161.00 260.68,167.86 267.76,174.51 274.84,180.92 281.92,187.08 289.00,193.00 296.08,198.67 303.16,204.10 310.24,209.29 317.32,214.25 324.40,219.00 331.48,223.54 338.56,227.88 345.64,232.02 352.72,235.99 359.80,239.79 366.88,243.43 373.96,246.91 381.04,250.25 388.12,253.46 395.20,256.53 402.28,259.48 409.36,262.31 416.44,265.04 423.52,267.66 430.60,270.18 437.68,272.60 444.76,274.94 451.84,277.19 458.92,279.37 466.00,281.46 473.08,283.49 480.16,285.44 487.24,287.33 494.32,289.15 501.40,290.92 508.48,292.63 515.56,294.28 522.64,295.89 529.72,297.44 536.80,298.95 543.88,300.41 550.96,301.82 558.04,303.20 565.12,304.53 572.20,305.83 579.28,307.09 586.36,308.32 593.44,309.51 600.52,310.67 607.60,311.80 614.68,312.90 621.76,313.97 628.84,315.01 635.92,316.03 643.00,317.02 650.08,317.98 657.16,318.92 664.24,319.84 671.32,320.74 678.40,321.62 685.48,322.47 692.56,323.30 699.64,324.12 706.72,324.92 713.80,325.70 720.88,326.46 727.96,327.20 735.04,327.93 742.12,328.64 749.20,329.34 756.28,330.02 763.36,330.69 770.44,331.35 777.52,331.99 784.60,332.62 791.68,333.23 798.76,333.83 805.84,334.43 812.92,335.01 820.00,335.57" fill="none" stroke="#155b92" stroke-width="3"/>
+<line x1="145" y1="87" x2="171" y2="87" stroke="#155b92" stroke-width="4"/>
+<text x="179" y="93" font-size="18" font-weight="normal" text-anchor="start" fill="#243044">λ = 0.01</text>
+</svg>
