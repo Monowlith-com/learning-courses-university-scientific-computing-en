@@ -2,9 +2,9 @@
 document_id: university_scientific_computing_en:_index
 series_id: university_scientific_computing_en:_index
 series_part: 2
-document_version: 1.0.0
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Course overview – University · Scientific Computing
 author: Stephan Kühn
 document_type: Course overview
@@ -33,7 +33,7 @@ The course is for university-level independent learners with calculus, linear al
 
 ## Modules and lessons {#S2}
 
-10 modules, 30 lessons, 4 supporting pages and 30 instructional graphics per language. All listed lessons have been authored.
+12 modules, 36 lessons, 4 supporting pages and 36 instructional graphics per language. All listed lessons have been authored.
 
 ### [M1 – Modelling and numerical reliability](30-M01-L01.md)
 
@@ -114,6 +114,22 @@ Performance model, parallelism and independent simulation.
 - [M10-L1 – Computational cost and memory hierarchy](30-M10-L01.md)
 - [M10-L2 – Parallelisation and scaling](30-M10-L02.md)
 - [M10-L3 – Capstone: heat conduction](30-M10-L03.md)
+
+### [M11 – Advanced numerical solvers and waves](30-M11-L01.md)
+
+Elective specialisation.
+
+- [M11-L1 – Matrix-free operators](30-M11-L01.md)
+- [M11-L2 – Multigrid and error correction](30-M11-L02.md)
+- [M11-L3 – Wave equation and numerical dispersion](30-M11-L03.md)
+
+### [M12 – Distributed and accelerated computing](30-M12-L01.md)
+
+Elective specialisation.
+
+- [M12-L1 – Domain decomposition and halo exchange](30-M12-L01.md)
+- [M12-L2 – Global reductions and reproducible results](30-M12-L02.md)
+- [M12-L3 – GPU stencils and memory accesses](30-M12-L03.md)
 
 ## Learning path and advanced study {#S3}
 

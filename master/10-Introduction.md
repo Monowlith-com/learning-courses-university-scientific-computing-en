@@ -2,9 +2,9 @@
 document_id: university_scientific_computing_en:introduction
 series_id: university_scientific_computing_en:_index
 series_part: 1
-document_version: 1.0.0
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Introduction – Scientific Computing
 author: Stephan Kühn
 document_type: Introduction
@@ -65,3 +65,7 @@ Reliable computation is iterative: refine the question, formulate a model, selec
 - [TUM – Contents of the Degree Program](https://www.cit.tum.de/en/cit/studium/studiengaenge/master-computational-science-engineering/contents/) · Module Overview and Exemplary Study Plan (from winter 2021/22) · Last accessed: 2026-12-02
 - [Driscoll & Braun – Fundamentals of Numerical Computation](https://fncbook.com/) · Contents, numerical methods and differential equations · Last accessed: 2026-12-02
 - [TUM – High performance computing for engineers](https://www.epc.ed.tum.de/en/lnm/teaching/high-performance-computing-for-engineers/) · Content: performance modelling and parallel scaling · Last accessed: 2026-12-02
+
+The two subsequent elective modules extend the core; they replace neither supervised university practice nor a full master’s curriculum.
+
+[M11 – Advanced numerical solvers and waves](30-M11-L01.md) · [M12 – Distributed and accelerated computing](30-M12-L01.md)

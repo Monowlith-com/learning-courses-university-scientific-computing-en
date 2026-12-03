@@ -9,8 +9,8 @@ Thematisch gegliederter Lernkurs in deutscher Sprache.
 ![language](https://img.shields.io/badge/language-DE-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
 ![subject](https://img.shields.io/badge/subject-Scientific%20Computing-blue?style=flat-square)
-![modules](https://img.shields.io/badge/modules-10-blue?style=flat-square)
-![lessons](https://img.shields.io/badge/lessons-30-blue?style=flat-square)
+![modules](https://img.shields.io/badge/modules-12-blue?style=flat-square)
+![lessons](https://img.shields.io/badge/lessons-36-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-scientific-computing-en?style=flat-square)
 
@@ -22,7 +22,7 @@ Thematisch gegliederter Lernkurs in deutscher Sprache.
 
 ## Überblick
 
-Dieser Kurs umfasst 30 Lektionen in 10 Modulen. Die Materialien können der Reihe nach gelesen oder gezielt zum Nachschlagen, Wiederholen und Vertiefen verwendet werden. Sie ersetzen keinen Unterricht, kein Studium und keinen anerkannten Abschluss.
+Dieser Kurs umfasst 36 Lektionen in 12 Modulen. Die Materialien können der Reihe nach gelesen oder gezielt zum Nachschlagen, Wiederholen und Vertiefen verwendet werden. Sie ersetzen keinen Unterricht, kein Studium und keinen anerkannten Abschluss.
 
 ## Inhalte
 

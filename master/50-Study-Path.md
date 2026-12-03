@@ -1,10 +1,10 @@
 ---
 document_id: university_scientific_computing_en:study-path
 series_id: university_scientific_computing_en:_index
-series_part: 33
-document_version: 1.0.0
+series_part: 39
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Study path
 author: Stephan Kühn
 document_type: Supporting material
@@ -48,3 +48,8 @@ Work through [M10-L3](30-M10-L03.md): derive the heat model, implement the updat
 ## Further study {#S4}
 
 Extensions: more demanding elliptic and hyperbolic problems, multigrid, advanced optimisation, high-performance computing on distributed systems and uncertainty quantification. [Course overview](20-Overview.md) · [Sources](60-Sources.md).
+
+After the existing core and capstone, two optional advanced modules follow. Start with the first lesson of each module; document modelling assumptions and the limitations of synthetic examples.
+
+- [M11 – Advanced numerical solvers and waves](30-M11-L01.md)
+- [M12 – Distributed and accelerated computing](30-M12-L01.md)

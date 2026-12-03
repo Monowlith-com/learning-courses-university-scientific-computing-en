@@ -1,10 +1,10 @@
 ---
 document_id: university_scientific_computing_en:sources
 series_id: university_scientific_computing_en:_index
-series_part: 34
-document_version: 1.0.1
+series_part: 40
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Sources
 author: Stephan Kühn
 document_type: Supporting material
@@ -191,3 +191,12 @@ The sources below are assigned to the actual subject pages. Internal pages work 
 - [Driscoll & Braun – Finite differences](https://fncbook.com/finitediffs/) · Finite-difference formulas · Last accessed: 2026-12-02
 
 [Course overview](20-Overview.md)
+
+## Advanced module sources {#advanced-sources}
+
+- [SciPy – LinearOperator](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.LinearOperator.html) · [M11-L1](30-M11-L01.md) · Matrix-free operator interface · Last accessed: 2026-12-03
+- [Cornell CS 6210 – Preconditioners and multigrid](https://www.cs.cornell.edu/courses/cs6210/2025fa/lec/2025-11-24.html) · [M11-L2](30-M11-L02.md) · Multigrid and preconditioning · Last accessed: 2026-12-03
+- [University of Illinois – Wave equation CFL condition](https://heath.web.engr.illinois.edu/iem/pde/wavecfl/) · [M11-L3](30-M11-L03.md) · CFL condition for the wave equation · Last accessed: 2026-12-03
+- [Open MPI – MPI_Sendrecv](https://docs.open-mpi.org/en/main/man-openmpi/man3/MPI_Sendrecv.3.html) · [M12-L1](30-M12-L01.md) · Combined pairwise exchange · Last accessed: 2026-12-03
+- [Open MPI – MPI_Allreduce](https://docs.open-mpi.org/en/main/man-openmpi/man3/MPI_Allreduce.3.html) · [M12-L2](30-M12-L02.md) · Collective reductions · Last accessed: 2026-12-03
+- [NVIDIA – CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html) · [M12-L3](30-M12-L03.md) · Coalescing and shared memory · Last accessed: 2026-12-03
